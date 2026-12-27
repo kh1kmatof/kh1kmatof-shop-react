@@ -1,0 +1,268 @@
+.page {
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+.head {
+  margin-bottom: 20px;
+}
+
+.head h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.count {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--main-gray);
+}
+
+.empty {
+  background: var(--main-surface);
+  border: 1px solid var(--main-border);
+  border-radius: 16px;
+  padding: 64px 20px;
+  text-align: center;
+}
+
+.empty h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.empty p {
+  font-size: 14px;
+  color: var(--main-gray);
+  max-width: 420px;
+  margin: 0 auto 20px;
+  line-height: 1.5;
+}
+
+.start_btn {
+  display: inline-block;
+  padding: 11px 24px;
+  border-radius: 10px;
+  background: var(--main-color);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.order_card {
+  background: var(--main-surface);
+  border: 1px solid var(--main-border);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.order_top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--main-border);
+}
+
+.order_meta {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.order_meta span {
+  font-size: 13px;
+  color: var(--main-gray);
+}
+
+.order_right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status_badge {
+  font-size: 12px;
+  font-weight: 600;
+  background: #dcfce7;
+  color: var(--main-success);
+  padding: 4px 10px;
+  border-radius: 99px;
+}
+
+.order_total {
+  font-size: 17px;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item_box {
+  background: var(--main-background);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.item_row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.thumb_wrap {
+  width: 62px;
+  height: 62px;
+  border-radius: 8px;
+  background: var(--main-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.thumb {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.item_info {
+  flex: 1;
+  min-width: 180px;
+}
+
+.item_title {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.item_sub {
+  font-size: 13px;
+  color: var(--main-gray);
+}
+
+.review_btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--main-color);
+  background: var(--main-surface);
+  color: var(--main-color);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.review_btn:hover {
+  background: var(--main-accent-bg);
+}
+
+.reviewed_link {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--main-success);
+}
+
+.saved_review {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--main-border);
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.stars {
+  color: #d97706;
+}
+
+.review_form {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--main-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 480px;
+}
+
+.stars_pick {
+  display: flex;
+  gap: 4px;
+}
+
+.star_on,
+.star_off {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.star_on {
+  color: #f59e0b;
+}
+
+.star_off {
+  color: #d1d5db;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #d5d9e2;
+  background: var(--main-surface);
+  font-size: 14px;
+  outline: none;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--main-color);
+}
+
+.error {
+  font-size: 13px;
+  color: var(--main-danger);
+}
+
+.form_actions {
+  display: flex;
+  gap: 8px;
+}
+
+.submit_btn {
+  padding: 9px 18px;
+  border-radius: 8px;
+  background: var(--main-color);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel_btn {
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: var(--main-surface);
+  border: 1px solid var(--main-border);
+  font-size: 13px;
+  cursor: pointer;
+}

@@ -1,0 +1,16 @@
+:root {
+  --main-blue: #e4eef7;
+  --main-blue-soft: #eef4fb;
+  --main-black: #181a20;
+  --main-gray: #646b78;
+  --main-muted: #949ba8;
+  --main-background: #f4f5f8;
+  --main-surface: #ffffff;
+  --main-border: #e6e8ee;
+  --main-color: #000899;
+  --main-color-hover: #000675;
+  --main-accent-bg: #ebeefe;
+  --main-danger: #dc2626;
+  --main-success: #15803d;
+  --main-yellow: #ffe81a;
+}
