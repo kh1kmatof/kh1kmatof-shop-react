@@ -1,75 +1,40 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# kh1kmatof next
 
-Currently, two official plugins are available:
+A practice e-commerce storefront built with **Next.js (App Router)**, **React**, **TypeScript**, and **Zustand** as part of a 3-stack comparison with Vue 3 and React (Vite).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logoColor=white)
 
-## React Compiler
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kh1kmatof-shop-next.vercel.app/)
+[![Vue 3 Version](https://img.shields.io/badge/Vue_3_Version-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://github.com/kh1kmatof/kh1kmatof-shop-vue)
+[![React Version](https://img.shields.io/badge/React_Version-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/kh1kmatof/kh1kmatof-shop-react)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## About
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Built as a portfolio learning project using the [DummyJSON API](https://dummyjson.com/). It covers server-fetched product catalog and detail pages, live debounced search, category/price/sort filtering, persistent cart & favourites (`localStorage`), mock orders with reviews, and `UZ / RU` localization.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Same Store, Three Stacks
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Aspect | [`kh1kmatof-shop-vue`](https://github.com/kh1kmatof/kh1kmatof-shop-vue) | [`kh1kmatof-shop-react`](https://github.com/kh1kmatof/kh1kmatof-shop-react) | `kh1kmatof-shop-next` (this repo) |
+| :--- | :--- | :--- | :--- |
+| Framework | Vue 3 + Vite | React + Vite | Next.js (App Router) |
+| Rendering | Client-side SPA | Client-side SPA | SSR + Client Components |
+| Language | JavaScript | TypeScript | TypeScript |
+| State | Pinia | Zustand | Zustand |
+| Routing | Vue Router | React Router | File-based App Router |
 
-```
+## Run Locally
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+```bash
+git clone [https://github.com/kh1kmatof/kh1kmatof-shop-next.git](https://github.com/kh1kmatof/kh1kmatof-shop-next.git)
+cd kh1kmatof-shop-next
+npm install
+npm run dev
